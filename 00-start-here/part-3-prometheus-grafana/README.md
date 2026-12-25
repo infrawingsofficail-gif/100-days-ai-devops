@@ -1,6 +1,6 @@
 # Part 3: Prometheus + Grafana on EKS
 
-Video: coming 30 Dec 2026 · **Previous:** [Part 2: GitHub Actions to EKS](../part-2-github-actions-eks) · **Next:** the 100 Days plan (31 Dec), then Day 1
+Video: [Prometheus + Grafana on EKS](https://www.youtube.com/watch?v=cAFeDcbdcgY) (public 30 Dec 2026) · **Previous:** [Part 2: GitHub Actions to EKS](../part-2-github-actions-eks) · **Next:** the 100 Days plan (31 Dec), then Day 1
 
 Give the Part 1 cluster a dashboard and one alert that matters. Needs the Part 1 cluster and the `hello` app running, plus Helm 3.
 
