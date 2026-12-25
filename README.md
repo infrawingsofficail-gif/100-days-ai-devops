@@ -2,10 +2,18 @@
 
 One video a day, from **1 January to 10 April 2027**, on the [InfraWings YouTube channel](https://www.youtube.com/@InfraWings). Each day explains one DevOps or AI-infrastructure idea with an everyday example, then shows the real commands. This repo holds the code for every day.
 
-**Start here:** [Your First AWS EKS Cluster with Terraform](https://www.youtube.com/watch?v=5uLADFhSFsM) · [Auto-Deploy to EKS with GitHub Actions](https://www.youtube.com/watch?v=qfopjV5Z3OE) (public on 28 Dec 2026)
+## Watch in this order
+
+| # | Video | Code |
+| --- | --- | --- |
+| Part 1 | [Your First AWS EKS Cluster with Terraform](https://www.youtube.com/watch?v=5uLADFhSFsM) | [part-1-eks-terraform](00-start-here/part-1-eks-terraform) |
+| Part 2 | [Auto-Deploy to EKS with GitHub Actions](https://www.youtube.com/watch?v=qfopjV5Z3OE) (public 28 Dec 2026) | [part-2-github-actions-eks](00-start-here/part-2-github-actions-eks) |
+| Day 1 onward | The 100 days below, one a day from 1 Jan 2027, each building on the one before | `day-NNN-topic` folders, added as each video goes live |
+
+Part 2 uses the cluster from Part 1, so do them in that order. Days 23 and 37 come back to these topics in more depth.
 
 ## How to use it
-- Each day has its own folder, `day-NNN-topic`, with a README, the code, and clean-up steps.
+- Each day has its own folder, `day-NNN-topic`, numbered in the order the videos go out, with a README, the code, and clean-up steps.
 - Anything that creates cloud resources costs money by the hour. Every folder says how to delete it, so do that the same day.
 - Never commit access keys or `.tfvars` files. The pipelines here use OIDC, so no AWS keys are stored in GitHub.
 
@@ -37,7 +45,7 @@ The five tracks are: Foundations (days 1-15), Kubernetes (16-35), CI/CD & GitOps
 | 20 | Wed 20 Jan | Storage: volumes and claims | reserved parking slots | coming |
 | 21 | Thu 21 Jan | Namespaces and RBAC | apartment floors and keys | coming |
 | 22 | Fri 22 Jan | Helm charts | meal kits | coming |
-| 23 | Sat 23 Jan | EKS with Terraform, step by step | opening a restaurant branch | [day-023](day-023-eks-terraform) |
+| 23 | Sat 23 Jan | EKS with Terraform, step by step | opening a restaurant branch | [Part 1](00-start-here/part-1-eks-terraform) |
 | 24 | Sun 24 Jan | Liveness and readiness probes | a doctor's check-up | coming |
 | 25 | Mon 25 Jan | Autoscaling pods (HPA) | opening extra billing counters | coming |
 | 26 | Tue 26 Jan | Autoscaling nodes (Karpenter) | an on-demand taxi fleet | coming |
@@ -51,7 +59,7 @@ The five tracks are: Foundations (days 1-15), Kubernetes (16-35), CI/CD & GitOps
 | 34 | Wed 03 Feb | Network policies | society gate rules | coming |
 | 35 | Thu 04 Feb | Upgrading clusters safely | renovating while living in the house | coming |
 | 36 | Fri 05 Feb | CI/CD explained | a factory assembly line | coming |
-| 37 | Sat 06 Feb | GitHub Actions to EKS | a recipe card that runs itself | [day-037](day-037-github-actions-eks) |
+| 37 | Sat 06 Feb | GitHub Actions to EKS | a recipe card that runs itself | [Part 2](00-start-here/part-2-github-actions-eks) |
 | 38 | Sun 07 Feb | Testing in pipelines (QA to DevOps) | quality checks at a factory | coming |
 | 39 | Mon 08 Feb | Container image scanning | an airport baggage scanner | coming |
 | 40 | Tue 09 Feb | GitOps with Argo CD | a GPS that keeps you on route | coming |

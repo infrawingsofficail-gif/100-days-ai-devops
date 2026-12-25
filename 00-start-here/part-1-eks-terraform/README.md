@@ -1,4 +1,4 @@
-# Day 23: EKS with Terraform, step by step
+# Part 1: EKS with Terraform, step by step
 
 Video: [Your First AWS EKS Cluster with Terraform](https://www.youtube.com/watch?v=5uLADFhSFsM)
 
@@ -18,3 +18,5 @@ kubectl get svc hello   # open the EXTERNAL-IP in a browser
 **Cost (Mumbai, approximate):** about $0.25-0.30 an hour in total. A 2-hour lab is usually under $1; a forgotten month is around $200. Set an AWS Budget alert first.
 
 Pick a Kubernetes version in EKS standard support (`kubernetes_version` in `main.tf`); extended support costs 6× more per hour.
+
+**Next:** [Part 2: GitHub Actions to EKS](../part-2-github-actions-eks)
