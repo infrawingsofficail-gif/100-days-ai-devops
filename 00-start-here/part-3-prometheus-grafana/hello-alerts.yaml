@@ -1,0 +1,18 @@
+apiVersion: monitoring.coreos.com/v1
+kind: PrometheusRule
+metadata:
+  name: hello-alerts
+  namespace: monitoring
+  labels:
+    release: monitoring   # must match your Helm release name, or the operator ignores this rule
+spec:
+  groups:
+    - name: hello
+      rules:
+        - alert: HelloDown
+          expr: kube_deployment_status_replicas_available{deployment="hello"} < 1
+          for: 2m
+          labels:
+            severity: critical
+          annotations:
+            summary: No hello pods are ready

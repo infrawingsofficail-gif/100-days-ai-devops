@@ -1,0 +1,17 @@
+# For your own apps that serve /metrics (the Part 1 demo page does not).
+apiVersion: monitoring.coreos.com/v1
+kind: ServiceMonitor
+metadata:
+  name: my-app
+  namespace: monitoring
+  labels:
+    release: monitoring
+spec:
+  namespaceSelector:
+    matchNames: [default]
+  selector:
+    matchLabels:
+      app: my-app
+  endpoints:
+    - port: http      # the *name* of the port on your Service
+      path: /metrics

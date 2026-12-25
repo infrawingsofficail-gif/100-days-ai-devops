@@ -8,9 +8,10 @@ One video a day, from **1 January to 10 April 2027**, on the [InfraWings YouTube
 | --- | --- | --- |
 | Part 1 | [Your First AWS EKS Cluster with Terraform](https://www.youtube.com/watch?v=5uLADFhSFsM) | [part-1-eks-terraform](00-start-here/part-1-eks-terraform) |
 | Part 2 | [Auto-Deploy to EKS with GitHub Actions](https://www.youtube.com/watch?v=qfopjV5Z3OE) (public 28 Dec 2026) | [part-2-github-actions-eks](00-start-here/part-2-github-actions-eks) |
+| Part 3 | Prometheus + Grafana on EKS (public 30 Dec 2026) | [part-3-prometheus-grafana](00-start-here/part-3-prometheus-grafana) |
 | Day 1 onward | The 100 days below, one a day from 1 Jan 2027, each building on the one before | `day-NNN-topic` folders, added as each video goes live |
 
-Part 2 uses the cluster from Part 1, so do them in that order. Days 23 and 37 come back to these topics in more depth.
+Parts 2 and 3 use the cluster from Part 1, so do them in that order. Days 23 and 37 come back to these topics in more depth.
 
 ## How to use it
 - Each day has its own folder, `day-NNN-topic`, numbered in the order the videos go out, with a README, the code, and clean-up steps.

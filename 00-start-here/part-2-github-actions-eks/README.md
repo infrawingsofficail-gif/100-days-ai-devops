@@ -21,4 +21,4 @@ If the AWS login fails with `AssumeRoleWithWebIdentity`, your repository may use
 
 **Clean up the same day:** `kubectl delete svc hello`, then `terraform destroy` in `terraform/`.
 
-**Previous:** [Part 1: EKS with Terraform](../part-1-eks-terraform) · **Next:** Day 1 of the 100 days (1 Jan 2027)
+**Previous:** [Part 1: EKS with Terraform](../part-1-eks-terraform) · **Next:** [Part 3: Prometheus + Grafana](../part-3-prometheus-grafana)
