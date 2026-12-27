@@ -128,3 +128,13 @@ The five tracks are: Foundations (days 1-15), Kubernetes (16-35), CI/CD & GitOps
 
 ## License
 MIT: use the code freely, at your own risk and cost. See [LICENSE](LICENSE).
+
+## AI Explained for Engineers (second series, daily 12:30 pm IST from 2 Jan 2027)
+
+Runs alongside the 100 days, in its own order. Code in [`ai-series/`](ai-series).
+
+| # | Date | Topic | Code |
+| --- | --- | --- | --- |
+| 1 | Sat 2 Jan | What an LLM really is | [ai-001](ai-series/ai-001-what-an-llm-is) |
+| 2 | Sun 3 Jan | Tokens and context windows | coming |
+| 3 | Mon 4 Jan | Prompts that work | coming |
