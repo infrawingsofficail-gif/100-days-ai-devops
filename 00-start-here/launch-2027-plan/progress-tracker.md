@@ -1,0 +1,104 @@
+# My 100 Days of AI DevOps
+
+Tick a day when you've watched it and run its code. Post one line a day with #100DaysOfAIDevOps.
+
+- [ ] Day 1 (Fri 01 Jan): What DevOps really is
+- [ ] Day 2 (Sat 02 Jan): Linux in 10 minutes
+- [ ] Day 3 (Sun 03 Jan): Networking: IP, DNS and ports
+- [ ] Day 4 (Mon 04 Jan): Git and GitHub
+- [ ] Day 5 (Tue 05 Jan): Bash scripting for automation
+- [ ] Day 6 (Wed 06 Jan): Docker containers
+- [ ] Day 7 (Thu 07 Jan): Dockerfile best practices
+- [ ] Day 8 (Fri 08 Jan): Docker Compose
+- [ ] Day 9 (Sat 09 Jan): Cloud basics: AWS regions and accounts
+- [ ] Day 10 (Sun 10 Jan): IAM users, roles and policies
+- [ ] Day 11 (Mon 11 Jan): VPC networking
+- [ ] Day 12 (Tue 12 Jan): EC2 and load balancers
+- [ ] Day 13 (Wed 13 Jan): S3 storage
+- [ ] Day 14 (Thu 14 Jan): Terraform basics
+- [ ] Day 15 (Fri 15 Jan): Terraform state and modules
+- [ ] Day 16 (Sat 16 Jan): Kubernetes in 10 minutes
+- [ ] Day 17 (Sun 17 Jan): Pods and Deployments
+- [ ] Day 18 (Mon 18 Jan): Services and Ingress
+- [ ] Day 19 (Tue 19 Jan): ConfigMaps and Secrets
+- [ ] Day 20 (Wed 20 Jan): Storage: volumes and claims
+- [ ] Day 21 (Thu 21 Jan): Namespaces and RBAC
+- [ ] Day 22 (Fri 22 Jan): Helm charts
+- [ ] Day 23 (Sat 23 Jan): EKS with Terraform, step by step
+- [ ] Day 24 (Sun 24 Jan): Liveness and readiness probes
+- [ ] Day 25 (Mon 25 Jan): Autoscaling pods (HPA)
+- [ ] Day 26 (Tue 26 Jan): Autoscaling nodes (Karpenter)
+- [ ] Day 27 (Wed 27 Jan): Requests and limits
+- [ ] Day 28 (Thu 28 Jan): Kubernetes networking and CNI
+- [ ] Day 29 (Fri 29 Jan): Debugging pods: 5 common errors
+- [ ] Day 30 (Sat 30 Jan): Jobs and CronJobs
+- [ ] Day 31 (Sun 31 Jan): StatefulSets and databases
+- [ ] Day 32 (Mon 01 Feb): Kubernetes security basics
+- [ ] Day 33 (Tue 02 Feb): Pod Identity for AWS access
+- [ ] Day 34 (Wed 03 Feb): Network policies
+- [ ] Day 35 (Thu 04 Feb): Upgrading clusters safely
+- [ ] Day 36 (Fri 05 Feb): CI/CD explained
+- [ ] Day 37 (Sat 06 Feb): GitHub Actions to EKS
+- [ ] Day 38 (Sun 07 Feb): Testing in pipelines (QA to DevOps)
+- [ ] Day 39 (Mon 08 Feb): Container image scanning
+- [ ] Day 40 (Tue 09 Feb): GitOps with Argo CD
+- [ ] Day 41 (Wed 10 Feb): Blue-green and canary releases
+- [ ] Day 42 (Thu 11 Feb): Rollbacks done right
+- [ ] Day 43 (Fri 12 Feb): Secrets in CI with OIDC
+- [ ] Day 44 (Sat 13 Feb): Monorepo vs many repos
+- [ ] Day 45 (Sun 14 Feb): Terraform in CI pipelines
+- [ ] Day 46 (Mon 15 Feb): Policy as code with Kyverno
+- [ ] Day 47 (Tue 16 Feb): Supply-chain security: SBOM and signing
+- [ ] Day 48 (Wed 17 Feb): Versioning releases
+- [ ] Day 49 (Thu 18 Feb): Feature flags
+- [ ] Day 50 (Fri 19 Feb): Halfway project: a full pipeline end to end
+- [ ] Day 51 (Sat 20 Feb): Observability basics
+- [ ] Day 52 (Sun 21 Feb): Prometheus metrics
+- [ ] Day 53 (Mon 22 Feb): Grafana dashboards
+- [ ] Day 54 (Tue 23 Feb): Logs with Loki
+- [ ] Day 55 (Wed 24 Feb): Tracing with OpenTelemetry
+- [ ] Day 56 (Thu 25 Feb): Alerts that matter
+- [ ] Day 57 (Fri 26 Feb): SLOs and error budgets
+- [ ] Day 58 (Sat 27 Feb): Incident response
+- [ ] Day 59 (Sun 28 Feb): Blameless postmortems
+- [ ] Day 60 (Mon 01 Mar): Chaos engineering
+- [ ] Day 61 (Tue 02 Mar): FinOps: reading your cloud bill
+- [ ] Day 62 (Wed 03 Mar): Capacity planning
+- [ ] Day 63 (Thu 04 Mar): How LLMs work, for engineers
+- [ ] Day 64 (Fri 05 Mar): GPUs explained
+- [ ] Day 65 (Sat 06 Mar): Run an LLM locally
+- [ ] Day 66 (Sun 07 Mar): vLLM on Kubernetes
+- [ ] Day 67 (Mon 08 Mar): GPU nodes on EKS
+- [ ] Day 68 (Tue 09 Mar): Model serving and autoscaling
+- [ ] Day 69 (Wed 10 Mar): Quantization
+- [ ] Day 70 (Thu 11 Mar): RAG explained
+- [ ] Day 71 (Fri 12 Mar): Vector databases
+- [ ] Day 72 (Sat 13 Mar): Deploy a RAG app on Kubernetes
+- [ ] Day 73 (Sun 14 Mar): LLM gateways and rate limits
+- [ ] Day 74 (Mon 15 Mar): LLM observability: tokens and cost
+- [ ] Day 75 (Tue 16 Mar): Prompt and model versioning
+- [ ] Day 76 (Wed 17 Mar): Evaluating LLM apps
+- [ ] Day 77 (Thu 18 Mar): AI agents explained
+- [ ] Day 78 (Fri 19 Mar): MCP: giving agents tools
+- [ ] Day 79 (Sat 20 Mar): Running agents safely in sandboxes
+- [ ] Day 80 (Sun 21 Mar): An AI code reviewer in CI
+- [ ] Day 81 (Mon 22 Mar): Guardrails and AI security
+- [ ] Day 82 (Tue 23 Mar): Fine-tuning vs RAG
+- [ ] Day 83 (Wed 24 Mar): MLOps pipeline basics
+- [ ] Day 84 (Thu 25 Mar): Cutting GPU costs
+- [ ] Day 85 (Fri 26 Mar): Project: your own AI platform on EKS
+- [ ] Day 86 (Sat 27 Mar): Platform engineering explained
+- [ ] Day 87 (Sun 28 Mar): Backstage developer portal
+- [ ] Day 88 (Mon 29 Mar): Golden-path templates
+- [ ] Day 89 (Tue 30 Mar): Crossplane: cloud from Kubernetes
+- [ ] Day 90 (Wed 31 Mar): Multi-team clusters
+- [ ] Day 91 (Thu 01 Apr): Multi-cloud basics
+- [ ] Day 92 (Fri 02 Apr): Backups and disaster recovery
+- [ ] Day 93 (Sat 03 Apr): Serverless vs containers
+- [ ] Day 94 (Sun 04 Apr): AI-assisted DevOps workflows
+- [ ] Day 95 (Mon 05 Apr): A DevOps portfolio that gets noticed
+- [ ] Day 96 (Tue 06 Apr): CKA exam plan
+- [ ] Day 97 (Wed 07 Apr): AWS Solutions Architect exam plan
+- [ ] Day 98 (Thu 08 Apr): Top Kubernetes questions answered
+- [ ] Day 99 (Fri 09 Apr): QA to DevOps and AI-infra roadmap
+- [ ] Day 100 (Sat 10 Apr): Day 100: recap and what's next

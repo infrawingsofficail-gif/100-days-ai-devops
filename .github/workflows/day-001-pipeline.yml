@@ -1,0 +1,25 @@
+name: day-001-pipeline
+
+on:
+  push:
+    paths:
+      - "day-001-what-devops-is/**"
+  pull_request:
+    paths:
+      - "day-001-what-devops-is/**"
+
+permissions:
+  contents: read
+
+jobs:
+  pipeline:
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: day-001-what-devops-is
+    steps:
+      - uses: actions/checkout@v6
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.13"
+      - run: ./pipeline.sh
