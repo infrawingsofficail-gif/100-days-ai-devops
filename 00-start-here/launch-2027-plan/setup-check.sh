@@ -12,10 +12,8 @@ for t in python3 git docker aws terraform kubectl helm; do
       kubectl)   v=$(kubectl version --client 2>/dev/null | head -n1) ;;
       helm)      v=$(helm version --short) ;;
     esac
-    printf "OK       %-10s %s\
-" "$t" "$v"
+    printf "OK       %-10s %s\n" "$t" "$v"
   else
-    printf "MISSING  %-10s first used on Day %s (install link in README)\
-" "$t" "${first_day[$t]}"
+    printf "MISSING  %-10s first used on Day %s (install link in README)\n" "$t" "${first_day[$t]}"
   fi
 done
