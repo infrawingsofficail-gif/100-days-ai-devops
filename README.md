@@ -25,7 +25,7 @@ The five tracks are: Foundations (days 1-15), Kubernetes (16-35), CI/CD & GitOps
 
 | Day | Date (IST, 7:30 pm) | Topic | Everyday example | Code |
 | --- | --- | --- | --- | --- |
-| 1 | Fri 01 Jan | What DevOps really is | a restaurant kitchen team | [day-001](day-001-what-devops-is) |
+| 1 | Fri 01 Jan | [What DevOps really is](https://www.youtube.com/watch?v=BRqziPzjgMw) | a restaurant kitchen team | [day-001](day-001-what-devops-is) |
 | 2 | Sat 02 Jan | Linux in 10 minutes | a house with rooms and keys | coming |
 | 3 | Sun 03 Jan | Networking: IP, DNS and ports | postal addresses and flat numbers | coming |
 | 4 | Mon 04 Jan | Git and GitHub | save points in a video game | coming |

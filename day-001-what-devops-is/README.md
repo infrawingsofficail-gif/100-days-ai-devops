@@ -1,6 +1,6 @@
 # Day 1: What DevOps really is
 
-Day 1 of 100 Days of AI DevOps. Video: [Day 1: What Is DevOps, Really?](https://www.youtube.com/@InfraWings) (public 1 Jan 2027)
+Day 1 of 100 Days of AI DevOps. Video: [Day 1: What Is DevOps, Really?](https://www.youtube.com/watch?v=BRqziPzjgMw) (public 1 Jan 2027)
 Previous: Day 0, The 2027 AI DevOps Roadmap (00-start-here/launch-2027-plan)
 Next: Day 2, Linux in 10 minutes (day-002-linux-in-10-minutes)
 
