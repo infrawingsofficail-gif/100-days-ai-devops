@@ -1,6 +1,6 @@
 # Day 2: Linux in 10 minutes
 
-Day 2 of 100 Days of AI DevOps. Video: <link on 2 Jan>
+Day 2 of 100 Days of AI DevOps. Video: https://www.youtube.com/watch?v=JOwSFR7WQNc (public Sat 2 Jan, 7:30 pm IST)
 Previous: Day 1, What DevOps really is (day-001-what-devops-is)
 Next: Day 3, Networking: IP, DNS and ports (day-003-networking-ip-dns-ports)
 

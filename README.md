@@ -30,7 +30,7 @@ The five tracks are: Foundations (days 1-15), Kubernetes (16-35), CI/CD & GitOps
 | Day | Date (IST, 7:30 pm) | Topic | Everyday example | Code |
 | --- | --- | --- | --- | --- |
 | 1 | Fri 01 Jan | [What DevOps really is](https://www.youtube.com/watch?v=BRqziPzjgMw) | a restaurant kitchen team | [day-001](day-001-what-devops-is) |
-| 2 | Sat 02 Jan | Linux in 10 minutes | a house with rooms and keys | coming |
+| 2 | Sat 02 Jan | [Linux in 10 minutes](https://www.youtube.com/watch?v=JOwSFR7WQNc) | a house with rooms and keys | [day-002](day-002-linux-in-10-minutes) |
 | 3 | Sun 03 Jan | Networking: IP, DNS and ports | postal addresses and flat numbers | coming |
 | 4 | Mon 04 Jan | Git and GitHub | save points in a video game | coming |
 | 5 | Tue 05 Jan | Bash scripting for automation | a washing-machine program | coming |
@@ -139,6 +139,6 @@ Runs alongside the 100 days, in its own order. Code in [`ai-series/`](ai-series)
 
 | # | Date | Topic | Code |
 | --- | --- | --- | --- |
-| 1 | Sat 2 Jan | What an LLM really is | [ai-001](ai-series/ai-001-what-an-llm-is) |
+| 1 | Sat 2 Jan | [What an LLM really is](https://www.youtube.com/watch?v=NTLI7Z2udxs) | [ai-001](ai-series/ai-001-what-an-llm-is) |
 | 2 | Sun 3 Jan | Tokens and context windows | coming |
 | 3 | Mon 4 Jan | Prompts that work | coming |
