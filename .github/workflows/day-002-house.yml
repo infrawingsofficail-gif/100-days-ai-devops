@@ -1,0 +1,22 @@
+name: day-002-house
+on:
+  push:
+    paths: ["day-002-linux-in-10-minutes/**", ".github/workflows/day-002-house.yml"]
+  pull_request:
+    paths: ["day-002-linux-in-10-minutes/**"]
+  workflow_dispatch:
+jobs:
+  house:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v6
+      - name: Build the practice house and solve it
+        working-directory: day-002-linux-in-10-minutes
+        run: |
+          ./make-house.sh
+          if ./check-house.sh; then echo "checker should fail first"; exit 1; fi
+          chmod u+x house/garage/start-car.sh
+          ./house/garage/start-car.sh
+          chmod 600 house/locker/secret.txt
+          cp house/kitchen/shopping-list.txt house/bedroom/
+          ./check-house.sh
