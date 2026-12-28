@@ -1,5 +1,9 @@
 # 100 Days of AI DevOps
 
+[![YouTube](https://img.shields.io/badge/YouTube-InfraWings-red?logo=youtube)](https://www.youtube.com/@InfraWings) [![GitHub stars](https://img.shields.io/github/stars/infrawingsofficail-gif/100-days-ai-devops?style=social)](https://github.com/infrawingsofficail-gif/100-days-ai-devops/stargazers) [![Day 1 pipeline](https://github.com/infrawingsofficail-gif/100-days-ai-devops/actions/workflows/day-001-pipeline.yml/badge.svg)](https://github.com/infrawingsofficail-gif/100-days-ai-devops/actions)
+
+⭐ **Star this repo** to follow along, and tick off each day in the free [100-day checklist](00-start-here/launch-2027-plan/progress-tracker.md).
+
 One video a day, from **1 January to 10 April 2027**, on the [InfraWings YouTube channel](https://www.youtube.com/@InfraWings). Each day explains one DevOps or AI-infrastructure idea with an everyday example, then shows the real commands. This repo holds the code for every day.
 
 ## Watch in this order
